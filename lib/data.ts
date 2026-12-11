@@ -1,6 +1,6 @@
 // Edit this file only: all site content lives here.
 export const profile = {
-  name: "Olaniyan Micahel Ayoade",
+  name: "Olaniyan Michael Ayoade",
   roles: ["Kubernetes Specialist", "Terraform Engineer", "CI/CD Architect", "Cloud Automation"],
   headline: "I build reliable cloud systems that scale with confidence",
   intro:
