@@ -1,6 +1,6 @@
 // Edit this file only: all site content lives here.
 export const profile = {
-  name: "Your Name",
+  name: "Olaniyan Micahel Ayoade",
   roles: ["Kubernetes Specialist", "Terraform Engineer", "CI/CD Architect", "Cloud Automation"],
   headline: "I build reliable cloud systems that scale with confidence",
   intro:
@@ -10,7 +10,7 @@ export const profile = {
   skills: ["Kubernetes", "Docker", "Terraform", "AWS", "Azure", "GitHub Actions", "ArgoCD", "Helm", "Prometheus", "Grafana", "Linux", "Python", "Bash"],
   links: {
     booking: "https://cal.com/your-handle",
-    email: "mailto:you@example.com",
+    email: "mailto:mcolaniyan@gmail.com",
     resume: "/resume.pdf",
     discord: "https://discord.gg/your-invite",
     github: "https://github.com/your-handle",
