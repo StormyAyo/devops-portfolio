@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 6 10 28; --fg: 255 255 255; --muted: 170 180 200;
+  --card: 20 28 48; --line: 34 42 64; --accent: 6 182 212;
+}
+:root[data-theme="light"] {
+  --bg: 248 250 252; --fg: 15 23 42; --muted: 80 92 112;
+  --card: 255 255 255; --line: 218 224 234; --accent: 8 145 178;
+}
+html { scroll-behavior: smooth; color-scheme: dark; }
+html[data-theme="light"] { color-scheme: light; }
+body { @apply bg-bg text-fg antialiased; }
+section[id] { scroll-margin-top: 5rem; }
+:focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 3px; }
+.cursor::after { content: "|"; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .cursor::after { animation: none; }
+}
